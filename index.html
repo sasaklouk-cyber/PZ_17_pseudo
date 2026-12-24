@@ -13,20 +13,28 @@
         <h1>Наведите курсор и исследуйте</h1>
         <a class="banner__link" href="#cards">Перейти к карточкам</a>
       </section>
+
       <section id="cards" class="cards">
-        <a class="card" href="#"
-          ><span>01</span>
+        <a class="card card--featured" href="#">
+          <span class="card__num">01</span>
           <h2>Двор</h2>
-          <p>История тихого двора.</p></a
-        ><a class="card" href="#"
-          ><span>02</span>
+          <p>История тихого двора.</p>
+          <span class="card__tooltip" role="tooltip">Маршрут занимает ~15 минут</span>
+        </a>
+
+        <a class="card card--accent" href="#">
+          <span class="card__num">02</span>
           <h2>Мост</h2>
-          <p>Маршрут через старый мост.</p></a
-        ><a class="card" href="#"
-          ><span>03</span>
+          <p>Маршрут через старый мост.</p>
+          <span class="card__tooltip" role="tooltip">Открыт круглосуточно</span>
+        </a>
+
+        <a class="card card--dark" href="#">
+          <span class="card__num">03</span>
           <h2>Вывеска</h2>
-          <p>Старый неоновый знак.</p></a
-        >
+          <p>Старый неоновый знак.</p>
+          <span class="card__tooltip" role="tooltip">Подсветка включается в 20:00</span>
+        </a>
       </section>
     </main>
   </body>
